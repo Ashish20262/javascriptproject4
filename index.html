@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+        <style>
+            /* #timer{
+                text-align: center;
+                margin-bottom: 100px;
+            } */
+        </style>
+</head>
+
+<body>
+    <div class="col-lg-8 mx-auto my-5 p-5 shadow">
+        <h2 id="question"></h2>
+
+        <div>
+            <input type="radio" class="form-check-input " name="option" value="0">
+            <span id="option1"></span>
+        </div>
+
+        <div>
+            <input type="radio" class="form-check-input " name="option" value="1">
+            <span id="option2"></span>
+        </div>
+
+        <div>
+            <input type="radio" class="form-check-input " name="option" value="2">
+            <span id="option3"></span>
+        </div>
+
+        <div>
+            <input type="radio" class="form-check-input " name="option" value="3">
+            <span id="option4"></span>
+        </div>
+
+        <div class="btn btn-group mt-3">
+            <button class="btn btn-danger" id="prev" onclick="prevquestion()">prev</button>
+            <button class="btn btn-dark" id="next" onclick="nextquestion()">next</button>
+            <button class="btn btn-info" id="submit" onclick="output()">submit</button>
+        </div>
+
+        <h3 id="timer">10:00</h3>
+
+    </div>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
